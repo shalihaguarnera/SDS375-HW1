@@ -1,0 +1,30 @@
+---
+title: "Shaliha Guarnera"
+image: "pictureee.jpg"
+links:
+  - label: LinkedIn
+    url: "https://linkedin.com/in/ShalihaGuarnera"
+  - label: GitHub
+    url: "https://github.com/shalihaguarnera"
+  - label: Email
+    url: "mailto:shalihaguarnera@utexas.edu"
+output:
+  postcards::trestles
+---
+ 
+## Bio
+
+Hello! My name is Shaliha Guarnera, and I am a third-year Statistics and Data Science major at UT Austin. I am pursuing a Business minor and CS certificate, and I am interested in data science, product management, and ML. I am from Houston, TX and I love to crochet and draw in my free time. 
+
+## Favorite Shows
+
+* Attack on Titan
+- Spy x Family
++ Jujutsu Kaisen
+* Demon Slayer
+
+```{r warning=FALSE, message=FALSE, echo=FALSE}
+
+print(Sys.time())
+
+```
